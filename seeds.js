@@ -529,9 +529,9 @@ window.SEEDS=[
   },
   {
     "name": "Purple poppy",
-    "species": "Papaver spp.",
+    "species": "Papaver sp.",
     "category": "Flowers",
-    "life": "?",
+    "life": "A",
     "supplier": "",
     "colour": "Purple",
     "depth": "0 (surface)",
@@ -541,12 +541,12 @@ window.SEEDS=[
     "germ": "",
     "temp": "",
     "maturity": "",
-    "indoor": "",
-    "outdoor": "Full sun",
-    "light": "",
-    "notes": "Poppies can have different life cycles and sizes; most resent root disturbance. Do not assume edible.",
+    "indoor": "0",
+    "outdoor": "-21",
+    "light": "Full sun",
+    "notes": "Direct sow in early spring; press seeds onto moist soil without covering. Avoid transplanting. Do not assume edible.",
     "source": "",
-    "caution": "Species unknown; confirm annual vs perennial before scheduling.",
+    "caution": "Annual as identified by owner; exact species and cultivar unconfirmed.",
     "id": "purple-poppy"
   },
   {
@@ -878,5 +878,27 @@ window.SEEDS=[
     "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chives",
     "caution": "General species ranges; hardiness varies by site.",
     "id": "garlic-chives"
+  },
+  {
+    "name": "Zinnia — Orange Tall",
+    "species": "Zinnia elegans",
+    "category": "Flowers",
+    "life": "A",
+    "supplier": "",
+    "colour": "Orange",
+    "depth": "0.6",
+    "spacing": "25–30",
+    "height": "60–120",
+    "spread": "25–40",
+    "germ": "5–10",
+    "temp": "21–24",
+    "maturity": "60–90",
+    "indoor": "4",
+    "outdoor": "0",
+    "light": "Full sun",
+    "notes": "Sow after frost when soil warms; deadhead for continued blooms. Tall plants may benefit from support.",
+    "source": "",
+    "caution": "General tall zinnia ranges; exact cultivar unconfirmed.",
+    "id": "zinnia-orange-tall"
   }
 ];
